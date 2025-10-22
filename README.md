@@ -4,7 +4,7 @@
 
 ## 📊 Execution Counter
 
-**Total Research Runs:** 89
+**Total Research Runs:** 0
 
 *This counter is automatically updated each time the research agent runs.*
 
